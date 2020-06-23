@@ -14,5 +14,7 @@
 
 *[Project user manual](https://github.com/jaskaur7/Group_A_SERVER-CLIENT_USING_TCP/wiki/Project-User-Manual)
 
+*[Project running in GitBash](https://github.com/jaskaur7/Group_A_SERVER-CLIENT_USING_TCP/wiki/Project-running-using-GitBash)
+
 
 
