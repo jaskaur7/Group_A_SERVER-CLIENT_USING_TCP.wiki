@@ -7,4 +7,5 @@
 *[Problem Statement](https://github.com/jaskaur7/Group_A_SERVER-CLIENT_USING_TCP/wiki/Problem-Statement)
 
 **Implementaion**
-*[Release] ()
+
+*[Releases](https://github.com/jaskaur7/Group_A_SERVER-CLIENT_USING_TCP/wiki/Releases)
