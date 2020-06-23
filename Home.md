@@ -2,7 +2,9 @@
 
 ### > This group project is created by Saksham Mal, Prerit Sikerwal,Hitin Sarin, Jaspreet Kaur. 
 
-### > This project is based on C language and TCP protocol is used in this.
+### > This project is based on C language 
+
+### > Socket programming is also used to implement concepts of TCP protocol.
 
 ### > It has 2 functional releases discussed further.
 
