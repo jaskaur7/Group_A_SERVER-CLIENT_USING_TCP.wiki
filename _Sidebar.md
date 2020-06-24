@@ -8,6 +8,7 @@
 
 **Developer Manual**
 
+*[File and Folder Organisation](https://github.com/jaskaur7/Group_A_SERVER-CLIENT_USING_TCP/wiki/File-and-Folder-Structure-Organization)
 
 
 **User Manual**
