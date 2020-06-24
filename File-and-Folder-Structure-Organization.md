@@ -50,7 +50,7 @@
 
 • server_multi.h
 
-**5. src ** : src folder consists of source code for the SERVER-CLIENT application consisting of:
+**5. src** : src folder consists of source code for the SERVER-CLIENT application consisting of:
 
 • common.c
 
