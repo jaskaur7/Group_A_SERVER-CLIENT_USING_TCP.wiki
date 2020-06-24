@@ -52,13 +52,12 @@
 
 **5. src** : src folder consists of source code for the SERVER-CLIENT application consisting of:
 
-• common.c
-
+5.1 server-singlethread
+• server.c
+5.2 server-mulithread
+• server.c
+5.3 client
 • client.c
-
-• server.c
-
-• server.c
 
 **6. lib** : lib folder consist of flowing file:
 
@@ -67,6 +66,6 @@
 
 **7. test** : test folder consists of the source folder for test scenarios regarding the project :
 
+7.1 src
 • test_client.c
-
 • test_server.c
