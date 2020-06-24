@@ -1,6 +1,6 @@
 #                   Welcome to the Group_A_SERVER-CLIENT_USING_TCP!
 
-> This group project is created by Saksham Mal, Prerit Sikerwal, Hitin Sarin, Jaspreet Kaur. 
+> This group project is created by Hitin Sarin, Jaspreet Kaur, Prerit Sikerwal, Saksham Mal. 
 
 > This project is based on C language 
 
